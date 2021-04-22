@@ -1,9 +1,90 @@
 # Project Approach
+```
 Course: II1302
-
 Project Group: 11
-
 Project working name: Body-Count
+Document owner: Simon Johannesson
+```
+
+---
 
 ## Abstract
 This document describes the environment in which the project Body-Count will operate. It covers how the team will operate, the artifacts, the expected standards and level of rigor required.
+
+---
+
+## Document purpose
+This document describes the environment in which the project will operate by identifying the practices to be followed and the tools to be used. This document: 
+* Describes the way of working.
+* Summarizes the use of practices, tools and associated guidelines.
+* Indicates the level of rigor required for internal and external deliverables.
+* Describes the procedures put in place to control the production of artifacts.
+
+---
+
+## Document scope
+The scope of this document is limited to consideration of:
+* The environment for the software development in the project.
+The scope of this document does not include consideration of:
+* Project and program management.
+* Integration testing.
+* Hardware development.
+* Development of project architecture.
+
+---
+
+## Document overview
+**This document contains the following sections ...**
+
+---
+
+## Objectives
+**State the aims of the approach being taken. Are there specific risks or previously identified weaknesses that are being addressed? Is the approach trialing something new?**
+
+The objective of the approach is to provide a good opportunity for the team to adopt a uniform and defined development process that promotes efficient development of qualitative, well-tested and safe software.
+
+---
+
+## Summary of approach
+**High level description of the overall approach being taken and why. If the project has dispersed teams then state how the issues around communication scheduling and other "soft" factors will be handled.**
+
+### Interfaces 
+
+### Standards
+
+### Alternatives considered
+
+---
+
+## Rigor
+**Describe expected level of formalism, approach to review deliverables etc. Break down into groups of deliverables if necessary (to distinguish between deliverables that are expected to go trough acceptance review vs. deliverables that only need peers to look over vs. deliverable requiring thorough internal walkthroughs etc.) It is useful to reference any required standards to be clear how the standards are supported.**
+
+---
+
+## Selection of practices
+**List the practices that will constitute the desired way of working for this project. A rationale for the selection should be added. Also list (if any) the tacit practices that this project would make use of.**
+
+---
+
+## Selection of tools
+**Describe the tools to use for which area and reference any assets to use with the tools (if relevant). Reference the appropriate tool guides.**
+
+* Scrum
+* Git
+* Github
+* Vue version ?
+* Node version ?
+* Jest version ?
+* Mirage version ?
+* 
+--- 
+
+## Improvement strategies
+**Describe the main approach to process improvement (anything from "Run periodic reviews of team performance and applicability of the way teams work..." to referencing a commercial process improvement framework.**
+
+Example: Make use of the scrum retrospectives to find if any part of the process has hindered or been suboptimal for the purpose of this project.
+
+---
+
+## Evaluation criteria
+**This section specifies how to measure the actual effectiveness of the way of working.**
