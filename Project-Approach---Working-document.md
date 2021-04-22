@@ -74,7 +74,7 @@ The objective of the approach is to provide a good opportunity for the team to a
     * API & database mocking.
     * Cloud testing requirements
 * Working with scrum & incremental development
-
+* Decision making, speed of development over maintainability and application scaling? -> Technical debt high.
 
 ---
 
