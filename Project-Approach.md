@@ -64,6 +64,15 @@ The objective of the approach is to provide a good opportunity for the team to a
 ## Selection of practices
 **List the practices that will constitute the desired way of working for this project. A rationale for the selection should be added. Also list (if any) the tacit practices that this project would make use of.**
 
+* Writing software specifications
+* Working with Git/Github
+    * Testing requirements
+    * Extent of unit tests (all code except UI)
+    * Failing tests and merging to master etc
+    * API & database mocking.
+    * Cloud testing requirements
+* Working with scrum & incremental development
+
 ---
 
 ## Selection of tools
@@ -76,7 +85,11 @@ The objective of the approach is to provide a good opportunity for the team to a
 * Node version ?
 * Jest version ?
 * Mirage version ?
-* 
+* Cloud
+    * IBMCloud
+    * Cloudant (CouchDB) - NoSQL database
+    * Cloud functions
+
 --- 
 
 ## Improvement strategies
