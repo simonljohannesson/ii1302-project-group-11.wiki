@@ -65,6 +65,8 @@ The objective of the approach is to provide a good opportunity for the team to a
 **List the practices that will constitute the desired way of working for this project. A rationale for the selection should be added. Also list (if any) the tacit practices that this project would make use of.**
 
 * Writing software specifications
+    * Where and how they are written/modeled.
+    * Interface specifications, could be important considering an api will be opened.
 * Working with Git/Github
     * Testing requirements
     * Extent of unit tests (all code except UI)
@@ -72,6 +74,7 @@ The objective of the approach is to provide a good opportunity for the team to a
     * API & database mocking.
     * Cloud testing requirements
 * Working with scrum & incremental development
+
 
 ---
 
