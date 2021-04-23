@@ -49,10 +49,14 @@ The objective of the approach is to provide a good opportunity for the team to a
 **High level description of the overall approach being taken and why. If the project has dispersed teams then state how the issues around communication scheduling and other "soft" factors will be handled.**
 
 ### Interfaces 
+How does the approach tie in with the approaches outside the project. For instance, an iterative project may need to tie-in to a program which is more waterfall based, or the project may contain an outsourced portion of work that is treated like a black box.
 
 ### Standards
+State any standards together with versions and dates, that the approach needs to conform to, and indicate, broadly, how this approach conforms. If compliance with the standard is critical, such as for medical equipment, the conformance description may need to be a separate an much more detailed document. Don't describe the standards fully, just the important features, and supply references and links to the standards full description.
 
 ### Alternatives considered
+Briefly describe other approaches that were considered and, importantly, why they were not adopted. This will allow people to better understand why the actual approach is being used, and is useful for process improvement.
+
 
 ---
 
