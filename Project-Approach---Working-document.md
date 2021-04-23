@@ -68,9 +68,25 @@ Briefly describe other approaches that were considered and, importantly, why the
 ## Selection of practices
 **List the practices that will constitute the desired way of working for this project. A rationale for the selection should be added. Also list (if any) the tacit practices that this project would make use of.**
 
+### Software specifications
+All public ``classes`` and ``functions`` should have software specifications that contain the following:
+    * A short description of what it does.
+    * Function specifications should also provide:
+         * Any side effects.
+         * Expected argument specification when the language is dynamically typed.
+         * Output specification when the language is dynamically typed.
+
+### Software development guidelines
+Software development best practices should be followed during the development of the project. Notable practices are:
+    * The Don't Repeat Yourself principle, reusing code will increase the development speed, facilitate more manageable maintenance and help prevent introduction of difficult to find bugs.
+    * A code section is considered done only when:
+        * **Meaningful** unit tests are done.
+        * The software specification requirement is fulfilled.
+
 * Writing software specifications
     * Where and how they are written/modeled.
     * Interface specifications, could be important considering an api will be opened.
+
 * Working with Git/Github
     * Testing requirements
     * Extent of unit tests (all code except UI)
