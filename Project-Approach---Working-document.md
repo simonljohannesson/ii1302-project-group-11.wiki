@@ -84,6 +84,7 @@ Software development best practices should be followed during the development of
         * The software specification requirement is fulfilled.
     * Error conditions should be handled with exceptions in Javascript.
     * Functions should not return ``null`` unless specified.
+
 ---
 
 * Writing software specifications
