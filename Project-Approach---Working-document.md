@@ -82,6 +82,9 @@ Software development best practices should be followed during the development of
     * A code section is considered done only when:
         * **Meaningful** unit tests are done.
         * The software specification requirement is fulfilled.
+    * Error conditions should be handled with exceptions in Javascript.
+    * Functions should not return ``null`` unless specified.
+---
 
 * Writing software specifications
     * Where and how they are written/modeled.
