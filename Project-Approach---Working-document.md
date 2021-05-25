@@ -7,17 +7,19 @@
 
 ---
 
-## **Abstract**
+## Abstract
 _Done, but may need to be revisited based on the turnout of the document._
 
 This document describes the environment in which the project Body-Count will operate. It covers how the team will operate, the artifacts, the expected standards and level of rigor required.
 
 ---
 
-## **Document purpose**
+## Document purpose
 _Done, but may need to be revisited based on the turnout of the document._
 
-This document describes the environment in which the project will operate by identifying the practices to be followed and the tools to be used. This document: 
+On an abstract level the document should be a _tool_ which can help the persons with the "Development Competency" assist the other team members with the points outlined in the Essence framework. [p.47, [Essence](https://www.omg.org/spec/Essence/1.2/PDF)]
+
+On a more specific level, this document describes working procedures and the environment in which the project will operate by identifying the practices to be followed and the tools to be used. This document: 
 * Describes the way of working.
 * Summarizes the use of practices, tools and associated guidelines.
 * Indicates the level of rigor required for internal and external deliverables.
@@ -25,7 +27,7 @@ This document describes the environment in which the project will operate by ide
 
 ---
 
-## **Document scope**
+## Document scope
 _Done, but may need to be revisited based on the turnout of the document._
 
 The scope of this document is limited to consideration of:
@@ -52,9 +54,9 @@ The project consists of mainly two parts, during the course of the project they 
 
 ---
 
-## **Objectives**
+## Objectives
 
-**State the aims of the approach being taken. Are there specific risks or previously identified weaknesses that are being addressed? Is the approach trialing something new?**
+_State the aims of the approach being taken. Are there specific risks or previously identified weaknesses that are being addressed? Is the approach trialing something new?_
 
 The objective of the approach is to provide a good opportunity for the team to adopt a uniform and defined development process that promotes efficient development of qualitative, well-tested and safe software.
 
@@ -66,6 +68,8 @@ _High level description of the overall approach being taken and why. If the proj
 
 
 ### Interfaces 
+_Proof read me_
+
 _How does the approach tie in with the approaches outside the project. For instance, an iterative project may need to tie-in to a program which is more waterfall based, or the project may contain an outsourced portion of work that is treated like a black box._
 
 The relevant interfaces identified are:
@@ -111,76 +115,69 @@ _State any standards together with versions and dates, that the approach needs t
 
 The scope of the project is to create a working prototype, not a product that can be deployed to a customer. So any standards that would otherwise apply, for example GDPR, CCPA and any Cybersecurity standards, are not applicable at this stage. The developers should however keep in mind that the system will have to conform to this type of standards in the future and should do their best to build a system that is ready for change.
 
-### **Alternatives considered**
-
-_Briefly describe other approaches that were considered and, importantly, why they were not adopted. This will allow people to better understand why the actual approach is being used, and is useful for process improvement._
-
-* One person owning the production branch and would have to approve every single pull request, too cumbersome with few perks compared to the chosen method of letting at least one person from the same team validate the pull request before allowing them to be merged to the production branch.
-
-* Not working with pull requests, to save time it could be viable to not use the pull request workflow. It can lead to lower code quality -> longer development times.
-
-* 
-
 ---
 
-## **Rigor**
-
+## Rigor
 _Describe expected level of formalism, approach to review deliverables etc. Break down into groups of deliverables if necessary (to distinguish between deliverables that are expected to go trough acceptance review vs. deliverables that only need peers to look over vs. deliverable requiring thorough internal walkthroughs etc.) It is useful to reference any required standards to be clear how the standards are supported._
 
-* the processes outlined in this document shall be followed
-
-Peer review prevalent over the entire project, should not accept if the Software Development Guidelines, as seen under the section with the same name, have not been followed.
+The team members should strive to follow the outlined processes and guidelines in the document, if they have not been followed the code resulting from them should not be allowed to be merged with the production branch without the proper amendments and/or reviews.
 
 
 ---
 
-## **Selection of practices**
-
+## Selection of practices
 
 _List the practices that will constitute the desired way of working for this project. A rationale for the selection should be added. Also list (if any) the tacit practices that this project would make use of._
 
-### **Software specifications**
+The following sections outline the practices that the team should follow for the duration of the project.
 
+### Software specifications
 
-All public ``classes`` and ``functions`` should have software specifications that contain the following:
+All interfaces, public ``classes`` and public ``functions`` should have software specifications that contain the following:
 
-    * A short description of what it does.
-    * Function specifications should also provide:
-         * Any side effects.
-         * Expected argument specification when the language is dynamically typed.
-         * Output specification when the language is dynamically typed.
+* A short description of what it does.
+* Function specifications should also provide:
+    * Any side effects.
+    * Expected argument specification when the language is dynamically typed.
+    * Output specification when the language is dynamically typed.
 
-### **Software development guidelines**
+Any software that cannot contain it's own software specification, such as the database, the IBM API and interfaces, should still have software specifications. The documentation should be placed in the respective folder in the GitHub repository and be clear with examples if applicable.
+
+### Software development guidelines
 
 _Description of this section? Seems to by my own added section._
 
-Technical debt: It can be reasonable to build the solution in a way that puts speed of development over maintainability, but the technical debt should be ...
 
-Software development best practices should be followed during the development of the project. Notable practices are:
+#### Leveraging team members with Development Competency
+To make sure that the team members can be as productive as possible, the people in the team with the "Development Competency" should lend themselves towards the other team members to assist with troubleshooting and resolution of coding problems as necessary.
+
+#### Working within the designed architecture
+When new functionality is implemented should be so within the bounds of the current [architecture](https://lucid.app/lucidchart/ae22f52a-3dd9-40cf-acc5-8bf036a64b0f/edit?page=ZfeB8VbHESR7#). If any team member is unable to see a solution implemented within the current architecture, then it is important that the team member raises the issue with someone with the "Development Competency". Once the issue has been raised, it should be the responsibility of the persons in the team with the "Development Competency" to assist the other team members to eihter find a solution within the architecture or augment the architecture in a way so that a viable solution can be created within it.
+
+#### General guidelines
+Software development best practices should be followed during the development of the project. Notable practices include:
 
 * The Don't Repeat Yourself principle, reusing code will increase the development speed, facilitate more manageable maintenance and help prevent introduction of difficult to find bugs.
 * A code section is considered done only when:
-    * _Meaningful_ unit tests are done.
+    * _Meaningful_ unit tests are written, where applicable.
     * The software specification requirement is fulfilled.
-* Error conditions should be handled with exceptions in Javascript.    ?????
-* Functions should not return ``null`` unless specified.
+* When designing functions the developer should take care to not return ``null`` or magic numbers as a way to describe error conditions.
 
-* feature driven (inherently coupled with the scrum way of working), implicitly applicable when working with scrum in the way the team does, but must also be mentioned explicitly since sometimes things may come up (unplanned tasks) and how they are developed should be regulated as well 
-* dependant on how well the team follows the scrum method, but developers should strive to define the sprint tasks in a concrete and transparant manner so that checked out tasks are clear and be as narrowly scoped as possible.
----
+#### Working with Git and Github
+The production branch in the Github repository should be set up in a way that it is impossible to push to it directly. If anyone wants to add their code to the production branch they shuould submit a Pull Request for the branch, which should have already merged in the production branch in order to assert that any merge conflicts already have been dealt with.
 
-* Writing software specifications
-    * Where and how they are written/modeled.
-    * Interface specifications, could be important considering an api will be opened.
+The team has a collective responsibility for reviewing the Pull Requests, and if in doubt the team members should request assistance from the one of the team members with the Development Competency.
 
-* Working with Git/Github
-    * Testing requirements
-    * Extent of unit tests (all code except UI)
-    * Failing tests and merging to master etc
-    * API & database mocking.
-    * Cloud testing requirements
-* Working with scrum & incremental development
-* Decision making, speed of development over maintainability and application scaling? -> Technical debt high.
+Before submitting a Pull Request the team members should assert that the requirements in this guide have been met, and that all unit tests are showing green and that code that cannot be tested any other way has been acceptance tested.
+
+Before merging a Pull Request the reviewer should assert that the unit tests are succeeding, as well as review the code that was submitted.
+
+#### API resource management
+Since the IBM API has limited resources available in the plan that the project is on it is important to avoid sending unecessary API calls during the development of the components that rely on the API. In order to let the development of functionality proceed separately from the API that it relies on the team has decided to use the framework Mirage which is able to "catch" the API calls and reply to them without calling the actual API.
+
+#### Technical debt
+The purpose of the project is to build a prototype and the time constraint is fairly imposing. The team has decided to favor speed of decision making and development over the maintainability and scalability of the application. So the team members should consider that severe technical debt might impede the development at the later stages of the project, but at the same time remember that some technical debt is acceptable in order to speed up the development pace.
+
 
 ---
 
