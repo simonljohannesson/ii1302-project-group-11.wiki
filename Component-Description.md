@@ -12,6 +12,7 @@ As the development of the component progresses so should this document.
 
 ### 1.1  Document Purpose
 The purpose of this document is to describe the behavior and interfaces of the Serverless Backend functionality component in order to:
+
 * Enable the implementation and maintenance effort to be sized and managed
 * Establish the dependencies that exist with other components
 * Support the independent development of this component
@@ -48,6 +49,7 @@ The scope of this document does not include consideration of:
 ### 1.3    Document Overview
 
 This document contains the following sections:
+
 * Required Behavior – behavior that is required from the component in terms of the responsibilities that it must satisfy and related requirements
 * Implementation Constraints – constraints like implementation environment, implementation language and related patterns, guidelines and standards
 * Provided Interfaces – the interfaces that the component must provide specified in terms of their signatures and constraints
@@ -76,6 +78,7 @@ The file [Cloud.md](https://github.com/simonljohannesson/ii1302-project-group-11
 
 ## 3   Implementation Constraints
 This section specifies the constraints acting upon the implementation of the component, such as:
+
 * The deployment environments within which it must operate
 * What language(s) it must be written in
 * The component frameworks it should operate within
@@ -235,7 +238,7 @@ The interfaces are unlikely to change, but the developers should take great care
 
 The internal structure of the component is fairly easily grasped, it consists of a database, a set of functions and an API. See the below image for reference.
 
-![Cloud-Conceptual-Architecture](cloud-conceptual-architecture.png)
+![Cloud-Conceptual-Architecture](https://raw.githubusercontent.com/wiki/simonljohannesson/ii1302-project-group-11/cloud-conceptual-architecture.png)
 
 In a zoomed in perspective the structure is slightly more complicated. See the image below. There are is no longer three discrete units, more like two main sub-components. The cloud functions and the database. 
 
@@ -245,4 +248,4 @@ The cloud functions consist of the HTTP API and the actions that have been menti
 
 The communication between these two sub-components have been covered earlier in this document, see 'Required Interfaces' and parts of 'Implementation Constraints' for more in deep information.
 
-![Component-Architecture](component-architecture.png)
+![Component-Architecture](https://raw.githubusercontent.com/wiki/simonljohannesson/ii1302-project-group-11/component-architecture.pngg)
