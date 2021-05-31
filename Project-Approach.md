@@ -8,14 +8,11 @@
 ---
 
 ## Abstract
-_Done, but may need to be revisited based on the turnout of the document._
-
 This document describes the environment in which the project Body-Count will operate. It covers how the team will operate, the artifacts, the expected standards and level of rigor required.
 
 ---
 
 ## Document purpose
-_Done, but may need to be revisited based on the turnout of the document._
 
 On an abstract level the document should be a _tool_ which can help the persons with the "Development Competency" assist the other team members with the points outlined in the Essence framework. [p.47, [Essence](https://www.omg.org/spec/Essence/1.2/PDF)]
 
@@ -23,15 +20,13 @@ On a more specific level, this document describes working procedures and the env
 * Describes the way of working.
 * Summarizes the use of practices, tools and associated guidelines.
 * Indicates the level of rigor required for internal and external deliverables.
-* Describes the procedures put in place to control the production of artifacts.
 
 ---
 
 ## Document scope
-_Done, but may need to be revisited based on the turnout of the document._
 
 The scope of this document is limited to consideration of:
-* The environment for the software development in the project.
+* The software development in the project.
 
 The scope of this document does not include consideration of:
 * Project and program management.
@@ -47,10 +42,15 @@ The project consists of mainly two parts, during the course of the project they 
 
 ---
 
-## **Document overview**
+## Document overview
 
-
-**This document contains the following sections ...**
+* Objectives
+* Summary of approach
+* Rigor
+* Selection of practices
+* Selection of tools
+* Improvement strategies
+* Evaluation criteria
 
 ---
 
@@ -62,17 +62,13 @@ The objective of the approach is to provide a good opportunity for the team to a
 
 ---
 
-## **Summary of approach**
+## Summary of approach
 
-_High level description of the overall approach being taken and why. If the project has dispersed teams then state how the issues around communication scheduling and other "soft" factors will be handled._
-
+High level description of the overall approach being taken.
 
 ### Interfaces 
-_Proof read me_
 
-_How does the approach tie in with the approaches outside the project. For instance, an iterative project may need to tie-in to a program which is more waterfall based, or the project may contain an outsourced portion of work that is treated like a black box._
-
-The relevant interfaces identified are:
+The interfaces relevant to the development of the product identified are:
 
  * Hardware & Cloud integration
  * Backend & Webapp integration
@@ -111,8 +107,6 @@ In order to minimize risks with the database the following actions should be tak
 
 ### Standards
 
-_State any standards together with versions and dates, that the approach needs to conform to, and indicate, broadly, how this approach conforms. If compliance with the standard is critical, such as for medical equipment, the conformance description may need to be a separate an much more detailed document. Don't describe the standards fully, just the important features, and supply references and links to the standards full description._
-
 The scope of the project is to create a working prototype, not a product that can be deployed to a customer. So any standards that would otherwise apply, for example GDPR, CCPA and any Cybersecurity standards, are not applicable at this stage. The developers should however keep in mind that the system will have to conform to this type of standards in the future and should do their best to build a system that is ready for change.
 
 ---
@@ -144,8 +138,6 @@ All interfaces, public ``classes`` and public ``functions`` should have software
 Any software that cannot contain it's own software specification, such as the database, the IBM API and interfaces, should still have software specifications. The documentation should be placed in the respective folder in the GitHub repository and be clear with examples if applicable.
 
 ### Software development guidelines
-
-_Description of this section? Seems to by my own added section._
 
 
 #### Leveraging team members with Development Competency
@@ -183,8 +175,6 @@ The purpose of the project is to build a prototype and the time constraint is fa
 
 ## Selection of tools
 
-_Describe the tools to use for which area and reference any assets to use with the tools (if relevant). Reference the appropriate tool guides._
-
 Project wide: 
 * Scrum, agile working method that is built on the Essence framework. Scrum usage is based on the publication 'Scrum and XP from the trenches - How we do Scrum' by Henrik Kniberg at InfoQ. The publication can be found [here](https://www.infoq.com/minibooks/scrum-xp-from-the-trenches-2/).
 
@@ -207,7 +197,6 @@ Backend:
 --- 
 
 ## Improvement strategies
-_Describe the main approach to process improvement (anything from "Run periodic reviews of team performance and applicability of the way teams work..." to referencing a commercial process improvement framework._
 
 Among the available tools the Scrum retrospective has been identified as the most impactful and workable approach for process improvement. The retrospective is carried out by the team at the end of each sprint and lets every team member give input on the positives and negatives of the sprint as well as give improvement suggestions. 
 
@@ -222,8 +211,6 @@ Since there are no external teams or managers that are expected to give input re
 ---
 
 ## Evaluation criteria
-
-_This section specifies how to measure the actual effectiveness of the way of working._
 
 When learning how to work with Scrum a first impression might be that the story points could be a good KPI for evaluating the effectiveness of the teams working procedures. However, the team is inexperienced with estimating time consumption of tasks, especially when it comes to tasks that require technologies they lack experience in. Even in general does the new technologies mean that the team members lack a solid baseline from where to draw conclusions on the effectiveness of the work procedures.
 
