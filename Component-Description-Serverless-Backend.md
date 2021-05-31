@@ -1,5 +1,10 @@
-# <Bodycount> Project <Serverless Backend> Component Description
+# Bodycount Project Serverless Backend Component Description
 
+---
+    Course: II1302
+    Project Group: 11
+    Project working name: Body-Count
+    Document owner: Simon Johannesson
 ---
 
 ## 1 Introduction
