@@ -60,6 +60,7 @@ This document contains the following sections:
 * Provided Interfaces – the interfaces that the component must provide specified in terms of their signatures and constraints
 * Required Interfaces – lists the interfaces that the component depends upon 
 * Internal Structure – optionally specifies the internal design structure of the component in terms of its constituent components and their relationships
+
 ---
 
 ## 2   Required Behavior
@@ -106,6 +107,7 @@ At the start of the project there was an interest to try and use a DevOps CI/CD 
 The API interface and it's related functionality should be implemented with consistency in mind, so there are some requriements.
 
 When an API calls fails the reply content should contain a JSON object of the following format:
+
 ```
 {
     error: <error message>
@@ -159,12 +161,14 @@ The operation will only give the information about the room if:
 * the room is public or the room is visible to the user by the user being either the room admin or among the users that the room is visible to
 
 Parameters:
+
 ```
 user_name - callers username
 room_name - name of the room to fetch room count from
 ```
 
 On success returns Json object on the form:
+
 ```
 {
     room_name: String <room name>, 
@@ -172,7 +176,9 @@ On success returns Json object on the form:
     last_updated: Serialized Date <date and time the room was last updated>
 }
 ```
+
 On failure returns Json object on the form:
+
 ```
 {
     error: <error message>
@@ -184,18 +190,23 @@ On failure returns Json object on the form:
 The new_room operation is responsible for creating a new room. The user calling the operation will become the admin of the room. If the room name is not available the operation will not succeed.
 
 Parameters:
+
 ```
 admin - the name of the administrator that is adding a new room
 room_name - the name of the room that should be created
 ```
+
 On success returns Json object on the form:
+
 ```
 {
     ok: true,
     id: <room_id>
 }
 ```
+
 On failure returns Json object on the form:
+
 ```
 {
     error: <error message>
@@ -207,6 +218,7 @@ On failure returns Json object on the form:
 The update_room_count operation is responsible for changing the count associated to a room. It provides a way for the user to reset the room if the count should for some reason not be accurate. In order for the operation to succeed the room must exist and the caller must be the admin of the room.
 
 Parameters:
+
 ```
 {
     room_name: String <name of room to update>,
@@ -214,14 +226,18 @@ Parameters:
     new_count_value: Integer <new value to set the room count to>
 }
 ```
+
 On success returns Json object on the form:
+
 ```
 {
     ok: true,
     id: <room_id>
 }
 ```
+
 On failure returns Json object on the form:
+
 ```
 {
     error: <error message>
