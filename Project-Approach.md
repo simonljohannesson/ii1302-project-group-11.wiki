@@ -1,4 +1,4 @@
-# Project Approach - Working document 
+# Project Approach
 
     Course: II1302
     Project Group: 11
