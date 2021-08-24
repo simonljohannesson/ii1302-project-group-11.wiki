@@ -7,6 +7,10 @@
     Document owner: Simon Johannesson
 ---
 
+Note: This document is part of the Projects Wiki page on Github. Link to [self](https://github.com/simonljohannesson/ii1302-project-group-11/wiki/Component-Description-Serverless-Backend)
+
+---
+
 ## 1 Introduction
 
 This document aims to provide a description of the Serverless Backend of the Body-Count project. Only the functionality connected to the open HTTP API is considered, thus the part of the backend that handles functionality connected to the IoT-device is _not_ in scope.
@@ -32,7 +36,7 @@ Below is a short bottom-up approach to what the sub-components do and how they a
 
 The NoSQL database holds the data needed for the project, the service is provided by IBM Cloudant which is built on top of Apache CouchDB. CouchDB provides an HTTP API to it's functionality.
 
-The IBM Cloud functions are made up of what IBM calls Actions. The actions are best described as scripts that are run in a runtime enviromment provided by IBM, the user of the cloud can choose one of several different runtime environments. The Actions interact with the database via the database HTTP API. 
+The IBM Cloud functions are made up of what IBM calls Actions. The actions are best described as scripts that are run in a runtime enviromment provided by IBM, the user of the cloud can choose one of several different runtime environments. The Actions interact with the database via the database HTTP API. For more practical information see section 7.
 
 The projects HTTP API is implemented using the API service provided by IBM Cloud. The different operations are linked to the Actions mentioned above.
 
@@ -270,3 +274,38 @@ The cloud functions consist of the HTTP API and the actions that have been menti
 The communication between these two sub-components have been covered earlier in this document, see 'Required Interfaces' and parts of 'Implementation Constraints' for more in deep information.
 
 ![Component-Architecture](https://raw.githubusercontent.com/wiki/simonljohannesson/ii1302-project-group-11/component-architecture.png)
+
+---
+
+## 7   Practical project information
+
+The code base is located in the projects [GitHub repository](https://github.com/simonljohannesson/ii1302-project-group-11). Since CI (continous integration) is not implemented it is necessary to manually publish the changes that is required. The changes are made in [IBM Cloud](https://cloud.ibm.com/), anyone trying to access the project should first assert that they have a login with the correct permissions and access. In order to get the correct access and permissions please contact Simon Johannesson or Victor Pettersson.
+
+### Manually publishing new code in the component
+
+1. Go to [IBM Cloud](https://cloud.ibm.com/) and log in.
+2. Navigate to [Actions in Functions](https://cloud.ibm.com/functions/actions), make sure that the namespace 'vpetters@kth.se_project' is available and selected.
+3. Press the 'Create new' button, select the appropriate entity to create. Likely the entity named Action is what is needed, so that is what will be used in this instruction. An Action is a snippet of code that can be run independently or run several in a chain by creating what is called a Sequence.
+4. Name the Action and select the 'Runtime' as per the 'Project Approach'.
+5. Press Create.
+6. The Action is created and it is now possible to add the code in the textbox that appears under the tab 'Code'.
+7. Any default parameters can be added under the tab 'Parameters', it is especially helpful for storing API tokens (for example for the CouchDb instance that is used for persistent data) which should not be stored on Github.
+9. Navigate to [API in Functions](https://cloud.ibm.com/functions/apimanagement) and select 'bodycount' API.
+10. Go to tab 'Define and Secure' and press 'Create operation'.
+11. Configure the Endpoint as required and press 'Create', when the modal closes don't forget to press 'Save' at the bottom of the page.
+12. The new endpoint is now set up and listening for requests.
+
+### Manually publishing changes to existing code in the component
+
+1. Perform step 1-2 from the instruction above.
+2. Press the action that should be changed.
+3. Make the necessary changes and press 'Save'.
+4. The changes are saved and applied immediately.
+
+### Manually publishing changes to existing endpoint in the component
+
+1. Perform step 1 from the instruction 'Manually publishing new code in the component'.
+2. Perform step 9 from the instruction 'Manually publishing new code in the component'.
+3. Go to tap 'Define and Secure'.
+4. On the operation that should be changed, press the three small dots on the right hand side. Select 'Edit operation' or 'Delete operation'.
+5. Make that necessary changes and press 'Save', when the modal closes don't forget to press 'Save' at the bottom of the page.

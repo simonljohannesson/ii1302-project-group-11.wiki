@@ -1,9 +1,13 @@
-# Project Approach
+# Project Approach - How to approach the project - A guidance document
 
     Course: II1302
     Project Group: 11
     Project working name: Body-Count
     Document owner: Simon Johannesson
+
+---
+
+Note: This document is part of the Projects Wiki page on Github. Link to [self](https://github.com/simonljohannesson/ii1302-project-group-11/wiki/Project-Approach)
 
 ---
 
