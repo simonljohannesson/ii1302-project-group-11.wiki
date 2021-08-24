@@ -269,4 +269,4 @@ The cloud functions consist of the HTTP API and the actions that have been menti
 
 The communication between these two sub-components have been covered earlier in this document, see 'Required Interfaces' and parts of 'Implementation Constraints' for more in deep information.
 
-![Component-Architecture](https://raw.githubusercontent.com/wiki/simonljohannesson/ii1302-project-group-11/component-architecture.pngg)
+![Component-Architecture](https://raw.githubusercontent.com/wiki/simonljohannesson/ii1302-project-group-11/component-architecture.png)

@@ -56,7 +56,7 @@ The project consists of mainly two parts, during the course of the project they 
 
 ## Objectives
 
-_State the aims of the approach being taken. Are there specific risks or previously identified weaknesses that are being addressed? Is the approach trialing something new?_
+
 
 The objective of the approach is to provide a good opportunity for the team to adopt a uniform and defined development process that promotes efficient development of qualitative, well-tested and safe software.
 
@@ -112,7 +112,6 @@ The scope of the project is to create a working prototype, not a product that ca
 ---
 
 ## Rigor
-_Describe expected level of formalism, approach to review deliverables etc. Break down into groups of deliverables if necessary (to distinguish between deliverables that are expected to go trough acceptance review vs. deliverables that only need peers to look over vs. deliverable requiring thorough internal walkthroughs etc.) It is useful to reference any required standards to be clear how the standards are supported._
 
 The team members should strive to follow the outlined processes and guidelines in the document, if they have not been followed the code resulting from them should not be allowed to be merged with the production branch without the proper amendments and/or reviews.
 
@@ -120,8 +119,6 @@ The team members should strive to follow the outlined processes and guidelines i
 ---
 
 ## Selection of practices
-
-_List the practices that will constitute the desired way of working for this project. A rationale for the selection should be added. Also list (if any) the tacit practices that this project would make use of._
 
 The following sections outline the practices that the team should follow for the duration of the project.
 
